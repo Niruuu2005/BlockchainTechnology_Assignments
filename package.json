@@ -1,0 +1,24 @@
+{
+  "name": "blockchain-lab-assignments",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Blockchain Lab assignments (1-5) in one Hardhat repository",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "node": "hardhat node",
+    "deploy:a1:local": "hardhat run assignment-1/deploy-local.js --network localhost",
+    "deploy:a2:local": "hardhat run assignment-2/deploy.js --network localhost",
+    "deploy:a2:amoy": "hardhat run assignment-2/deploy.js --network polygonAmoy",
+    "ipfs:upload": "node assignment-4/ipfs.js"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "dotenv": "^16.4.5",
+    "hardhat": "^2.22.8"
+  },
+  "dependencies": {
+    "axios": "^1.7.4",
+    "form-data": "^4.0.0"
+  }
+}

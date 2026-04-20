@@ -1,0 +1,7 @@
+{
+  "network": "polygonAmoy",
+  "contractName": "SimpleStorageA2",
+  "address": "PASTE_DEPLOYED_ADDRESS_HERE",
+  "txHash": "PASTE_DEPLOYMENT_TX_HASH_HERE",
+  "abi": []
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Assignment 3 dApp</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/ethers@6.13.2/dist/ethers.umd.min.js"></script>
+</head>
+<body>
+  <main class="container">
+    <h1>SimpleStorage dApp</h1>
+    <p>Connect MetaMask and interact with the deployed contract.</p>
+
+    <button id="connectBtn">Connect Wallet</button>
+    <p id="walletStatus">Wallet: Not connected</p>
+
+    <section class="card">
+      <h2>Set Value</h2>
+      <input id="valueInput" type="number" placeholder="Enter value" />
+      <button id="setValueBtn">Send setValue Transaction</button>
+    </section>
+
+    <section class="card">
+      <h2>Increment Counter</h2>
+      <button id="incrementBtn">Send incrementCounter Transaction</button>
+    </section>
+
+    <section class="card">
+      <h2>Set Message</h2>
+      <input id="messageInput" type="text" placeholder="Enter message" />
+      <button id="setMessageBtn">Send setMessage Transaction</button>
+    </section>
+
+    <section class="card">
+      <h2>Current On-Chain State</h2>
+      <button id="refreshBtn">Refresh State</button>
+      <p id="stateOutput">Value: - | Counter: - | Message: -</p>
+    </section>
+
+    <p id="txStatus"></p>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
